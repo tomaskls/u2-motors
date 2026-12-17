@@ -1,0 +1,10 @@
+{
+  // Cloudflare Workers: statinė svetainė iš `next build` (output: "export") katalogo ./out
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "u2-motors",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page"
+  }
+}
